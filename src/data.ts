@@ -329,21 +329,6 @@ int crypto_kem_dec(unsigned char *ss, const unsigned char *ct, const unsigned ch
         "Built experience finding and reporting security flaws"
       ],
       tech: ["IoT Security", "Vulnerability Assessment", "Red Team Operations"]
-    },
-    {
-      id: "bounty-research",
-      period: "CONTINUOUS",
-      role: "INDEPENDENT SECURITY RESEARCHER & CTF PLAYER",
-      organization: "Global Threat Research / Bug Bounty",
-      location: "REMOTE // DISTRIBUTED",
-      badge: "FIELD OPERATIONS",
-      description: "Conducting continuous security research into defense evasion, endpoint detection bypasses, memory injection techniques, and competitive CTF problem solving.",
-      highlights: [
-        "Participant, NUST AI Hackathon — engineered intelligent cyber threat defense prototype",
-        "40+ CTF pwn/rev challenges solved across TryHackMe and HackTheBox platforms",
-        "Published technical writeups on split-process memory injection and BoringSSL JA3 fingerprinting"
-      ],
-      tech: ["Reverse Engineering", "Metasploit", "LinPEAS", "Shodan", "YARA", "Snort/Suricata"]
     }
   ],
   credentials: [
