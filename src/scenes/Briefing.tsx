@@ -169,6 +169,14 @@ export const BriefingScene: React.FC = () => {
                   <ExternalLink size={13} className="absolute right-3 top-3 text-[#8e929b] group-hover:text-[#efe6d5] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 shrink-0" />
                 </a>
 
+                <a
+                  href={OPERATOR_DATA.links.resume}
+                  download
+                  className="group relative flex h-[104px] w-[104px] shrink-0 flex-col items-center justify-center gap-2 p-3 rounded-xl bg-[#0b0b0e] border border-white/[0.08] hover:border-[var(--red)]/60 hover:bg-[#111116] hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(255,42,75,0.12)] text-[#efe6d5] text-center transition-all duration-300 font-body text-xs font-medium"
+                >
+                  <FileText size={18} className="text-[#a7a9af] transition-transform duration-300 group-hover:scale-110" />
+                  <span>Dossier</span>
+                </a>
               </div>
             </div>
           </div>

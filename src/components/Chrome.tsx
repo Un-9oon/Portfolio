@@ -64,6 +64,13 @@ export const Chrome: React.FC<ChromeProps> = ({
           })}
         </nav>
 
+        <a
+          href={OPERATOR_DATA.links.resume}
+          download
+          className="rounded-full border border-white/[0.14] px-4 py-2 font-body text-xs font-medium text-[#efe6d5] transition-colors hover:border-white/30 hover:bg-white/[0.05]"
+        >
+          Dossier ↗
+        </a>
       </header>
 
       {/* Minimalist Bottom Progress Rail */}
