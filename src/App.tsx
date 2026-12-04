@@ -14,6 +14,7 @@ import { BriefingScene } from './scenes/Briefing';
 
 export const App: React.FC = () => {
   const wheelTransitionCooldown = useRef(false);
+  const touchStartY = useRef<number | null>(null);
   const { progress, activeSceneIndex, frameIndex } = useScrollDirector();
   const { isMobile } = useWindowDimensions();
 
@@ -78,6 +79,32 @@ export const App: React.FC = () => {
   const heroWordmarkOpacity = Math.max(0, 1 - exactScene * 1.45);
   const heroWordmarkY = -exactScene * 64;
 
+  const transitionSceneAtBoundary = (
+    panel: HTMLDivElement,
+    sceneIndex: number,
+    movingDown: boolean,
+  ) => {
+    const maxScroll = Math.max(0, panel.scrollHeight - panel.clientHeight);
+    const atTop = panel.scrollTop <= 1;
+    const atBottom = panel.scrollTop >= maxScroll - 1;
+    const reachedBoundary = movingDown ? atBottom : atTop;
+
+    if (!reachedBoundary) return false;
+
+    // Keep one swipe or trackpad momentum sequence from skipping scenes.
+    if (wheelTransitionCooldown.current) return true;
+
+    const nextScene = sceneIndex + (movingDown ? 1 : -1);
+    if (nextScene < 0 || nextScene >= SCENES.length) return false;
+
+    wheelTransitionCooldown.current = true;
+    window.setTimeout(() => {
+      wheelTransitionCooldown.current = false;
+    }, 1500);
+    director.scrollToScene(nextScene);
+    return true;
+  };
+
   const handleSceneWheel = (event: React.WheelEvent<HTMLDivElement>, sceneIndex: number) => {
     // Keep Lenis from also scrolling the page track while the scene panel uses
     // its own native scroll. React's target/bubble handler runs before Lenis'
@@ -85,33 +112,31 @@ export const App: React.FC = () => {
     event.stopPropagation();
     if (Math.abs(event.deltaY) < Math.abs(event.deltaX)) return;
 
-    const panel = event.currentTarget;
-    const maxScroll = Math.max(0, panel.scrollHeight - panel.clientHeight);
-    const atTop = panel.scrollTop <= 1;
-    const atBottom = panel.scrollTop >= maxScroll - 1;
-    const movingDown = event.deltaY > 0;
-    const reachedBoundary = movingDown ? atBottom : atTop;
-
-    if (!reachedBoundary) return;
-
-    // A single trackpad gesture can emit many wheel events. Letting later
-    // momentum events through after the animation lock releases skips scenes.
-    if (wheelTransitionCooldown.current) {
+    if (transitionSceneAtBoundary(event.currentTarget, sceneIndex, event.deltaY > 0)) {
       event.preventDefault();
-      return;
     }
+  };
 
-    const nextScene = sceneIndex + (movingDown ? 1 : -1);
-    if (nextScene < 0 || nextScene >= SCENES.length) return;
+  const handleSceneTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
+    touchStartY.current = event.touches[0]?.clientY ?? null;
+  };
 
-    // Let this scene scroll natively until its content ends, then advance exactly
-    // one scene instead of letting a large wheel gesture skip several scenes.
-    event.preventDefault();
-    wheelTransitionCooldown.current = true;
-    window.setTimeout(() => {
-      wheelTransitionCooldown.current = false;
-    }, 1500);
-    director.scrollToScene(nextScene);
+  const handleSceneTouchEnd = (event: React.TouchEvent<HTMLDivElement>, sceneIndex: number) => {
+    const startY = touchStartY.current;
+    touchStartY.current = null;
+    if (startY === null) return;
+
+    const endY = event.changedTouches[0]?.clientY;
+    if (endY === undefined) return;
+    const swipeDistance = endY - startY;
+    if (Math.abs(swipeDistance) < 45) return;
+
+    // On touch screens, swiping up advances after the current scene is fully
+    // read; swiping down returns to the previous scene at the top boundary.
+    if (transitionSceneAtBoundary(event.currentTarget, sceneIndex, swipeDistance < 0)) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
   };
 
   const sceneNodes = [
@@ -218,6 +243,8 @@ export const App: React.FC = () => {
               data-lenis-prevent={isInteractive ? '' : undefined}
               data-scene-index={idx}
               onWheel={isInteractive ? (event) => handleSceneWheel(event, idx) : undefined}
+              onTouchStart={isInteractive ? handleSceneTouchStart : undefined}
+              onTouchEnd={isInteractive ? (event) => handleSceneTouchEnd(event, idx) : undefined}
             >
               {node}
             </div>
