@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Key, Check, Copy, ExternalLink, ShieldCheck } from 'lucide-react';
+import { Mail, Key, Check, Copy, ExternalLink, ShieldCheck, FileText } from 'lucide-react';
 import { OPERATOR_DATA } from '../data';
 import { SceneTransition } from '../components/SceneTransition';
 
