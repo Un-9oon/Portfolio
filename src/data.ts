@@ -47,7 +47,8 @@ export const OPERATOR_DATA = {
   phone: "0329-5965867",
   links: {
     github: "https://github.com/Un-9oon",
-    linkedin: "https://www.linkedin.com/in/0m4r5h4hzad/"
+    linkedin: "https://www.linkedin.com/in/0m4r5h4hzad/",
+    resume: "./resume.pdf"
   },
   featuredRepos: [
     { name: "Evasive Rev Shell" },
