@@ -1,0 +1,247 @@
+@import "tailwindcss";
+@import '@fontsource/anton';
+@import '@fontsource/syne/700.css';
+@import '@fontsource/syne/800.css';
+@import '@fontsource/instrument-serif/400.css';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/ibm-plex-mono/600.css';
+
+:root {
+  --bg: #0b0b0e;
+  --surface: #121217;
+  --surface-elevated: #18181f;
+  --surface-border: rgba(255, 255, 255, 0.09);
+  --red: #e63946;
+  --red-dim: rgba(230, 57, 70, 0.10);
+  --red-glow: rgba(230, 57, 70, 0.25);
+  --green: #10b981;
+  --green-glow: rgba(16, 185, 129, 0.2);
+  --amber: #f59e0b;
+  --ink: #f4f1ea;
+  --cream: #efe6d5;
+  --mute: #8e929b;
+  --line: rgba(255, 255, 255, 0.08);
+  
+  --font-cover: 'Anton', sans-serif;
+  --font-display: 'Syne', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+  --font-body: 'Plus Jakarta Sans Variable', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html, body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
+  }
+
+}
+
+::selection {
+  background-color: var(--red);
+  color: #ffffff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #252a38;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--red);
+}
+
+/* Typography Utility Classes */
+.font-cover {
+  font-family: var(--font-cover);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.manifesto-word {
+  display: inline-block;
+  margin-right: 0.45em;
+  margin-bottom: 0.15em;
+}
+
+/* Static Subtle Architectural Grid — Position Fixed with ZERO Scroll Flickering */
+.static-cyber-grid {
+  background-size: 64px 64px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+}
+
+.cyber-grid {
+  background-color: var(--bg);
+}
+
+.cyber-grid-dense {
+  background-color: var(--bg);
+}
+
+.scanlines {
+  position: relative;
+}
+
+/* Tactical HUD Borders */
+.hud-corner-tl {
+  position: relative;
+}
+.hud-corner-tl::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--red);
+  border-left: 2px solid var(--red);
+}
+.hud-corner-br::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid var(--red);
+  border-right: 2px solid var(--red);
+}
+
+/* 3D Coordinate Plane War-Room (Subtle Ambient) */
+.war-room-perspective {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.war-room-plane {
+  transform: rotateX(68deg) translateZ(-80px);
+  background: radial-gradient(ellipse at center, rgba(255, 42, 75, 0.05) 0%, transparent 70%);
+}
+
+/* Radar rings */
+.radar-ring {
+  border: 1px solid rgba(255, 42, 75, 0.15);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.radar-sweep {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 500px;
+  height: 500px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: conic-gradient(from 0deg at 50% 50%, rgba(255, 42, 75, 0.12) 0deg, transparent 60deg, transparent 360deg);
+  animation: radar-spin 6s linear infinite;
+  pointer-events: none;
+}
+
+/* Radar spin keyframes */
+@keyframes radar-spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Text Glitch Keyframes */
+@keyframes text-flicker {
+  0%, 100% { opacity: 1; }
+  92% { opacity: 1; }
+  93% { opacity: 0.7; }
+  94% { opacity: 1; }
+  98% { opacity: 0.9; }
+}
+
+.tactical-flicker {
+  animation: text-flicker 4s infinite;
+}
+
+/* Stroke text */
+.text-stroke-red {
+  -webkit-text-stroke: 1.5px var(--red);
+  color: transparent;
+}
+.text-stroke-dim {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+  color: transparent;
+}
+.text-stroke-cream {
+  -webkit-text-stroke: 1.5px rgba(239, 230, 213, 0.92);
+  color: transparent;
+}
+
+/* Pulse beacon */
+@keyframes beacon-ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+.beacon-ping {
+  animation: beacon-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Infinite Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: inline-flex;
+  animation: marquee 25s linear infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

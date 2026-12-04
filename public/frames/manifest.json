@@ -1,0 +1,1087 @@
+{
+  "frameCount": 80,
+  "lgWidth": 960,
+  "lgHeight": 540,
+  "smWidth": 480,
+  "smHeight": 270,
+  "shots": {
+    "hero": {
+      "start": 0,
+      "end": 14,
+      "label": "Look up & lock"
+    },
+    "about": {
+      "start": 15,
+      "end": 29,
+      "label": "Pockets to watch buckle"
+    },
+    "weaponry": {
+      "start": 30,
+      "end": 44,
+      "label": "Arms crossed / stance"
+    },
+    "operations": {
+      "start": 45,
+      "end": 55,
+      "label": "Tactical stance Part 1"
+    },
+    "arsenal": {
+      "start": 56,
+      "end": 67,
+      "label": "Tactical stance Part 2"
+    },
+    "credentials": {
+      "start": 68,
+      "end": 79,
+      "label": "Tactical stance Part 3"
+    },
+    "briefing": {
+      "start": 0,
+      "end": 14,
+      "reversed": true,
+      "label": "Facing camera lock"
+    }
+  },
+  "frames": [
+    {
+      "index": 0,
+      "sourceFrame": 0,
+      "filename": "f000.webp",
+      "bbox": [
+        0.349,
+        0.0333,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4902,
+      "cy": 0.1556
+    },
+    {
+      "index": 1,
+      "sourceFrame": 3,
+      "filename": "f001.webp",
+      "bbox": [
+        0.3479,
+        0.0333,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4902,
+      "cy": 0.1553
+    },
+    {
+      "index": 2,
+      "sourceFrame": 6,
+      "filename": "f002.webp",
+      "bbox": [
+        0.3479,
+        0.0333,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4903,
+      "cy": 0.1551
+    },
+    {
+      "index": 3,
+      "sourceFrame": 9,
+      "filename": "f003.webp",
+      "bbox": [
+        0.3479,
+        0.0333,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4903,
+      "cy": 0.1549
+    },
+    {
+      "index": 4,
+      "sourceFrame": 12,
+      "filename": "f004.webp",
+      "bbox": [
+        0.3479,
+        0.0315,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4903,
+      "cy": 0.1537
+    },
+    {
+      "index": 5,
+      "sourceFrame": 15,
+      "filename": "f005.webp",
+      "bbox": [
+        0.3469,
+        0.0315,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4904,
+      "cy": 0.1534
+    },
+    {
+      "index": 6,
+      "sourceFrame": 18,
+      "filename": "f006.webp",
+      "bbox": [
+        0.3469,
+        0.0278,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4906,
+      "cy": 0.151
+    },
+    {
+      "index": 7,
+      "sourceFrame": 21,
+      "filename": "f007.webp",
+      "bbox": [
+        0.3458,
+        0.0278,
+        0.6427,
+        1.0
+      ],
+      "cx": 0.4907,
+      "cy": 0.1493
+    },
+    {
+      "index": 8,
+      "sourceFrame": 24,
+      "filename": "f008.webp",
+      "bbox": [
+        0.3458,
+        0.0259,
+        0.6427,
+        1.0
+      ],
+      "cx": 0.4906,
+      "cy": 0.1473
+    },
+    {
+      "index": 9,
+      "sourceFrame": 27,
+      "filename": "f009.webp",
+      "bbox": [
+        0.3458,
+        0.0259,
+        0.6438,
+        1.0
+      ],
+      "cx": 0.4909,
+      "cy": 0.1463
+    },
+    {
+      "index": 10,
+      "sourceFrame": 30,
+      "filename": "f010.webp",
+      "bbox": [
+        0.3458,
+        0.0241,
+        0.6438,
+        1.0
+      ],
+      "cx": 0.4908,
+      "cy": 0.1444
+    },
+    {
+      "index": 11,
+      "sourceFrame": 33,
+      "filename": "f011.webp",
+      "bbox": [
+        0.3458,
+        0.0222,
+        0.6448,
+        1.0
+      ],
+      "cx": 0.4908,
+      "cy": 0.1436
+    },
+    {
+      "index": 12,
+      "sourceFrame": 36,
+      "filename": "f012.webp",
+      "bbox": [
+        0.3458,
+        0.0222,
+        0.6448,
+        1.0
+      ],
+      "cx": 0.4909,
+      "cy": 0.1436
+    },
+    {
+      "index": 13,
+      "sourceFrame": 39,
+      "filename": "f013.webp",
+      "bbox": [
+        0.3458,
+        0.0222,
+        0.6448,
+        1.0
+      ],
+      "cx": 0.491,
+      "cy": 0.1432
+    },
+    {
+      "index": 14,
+      "sourceFrame": 42,
+      "filename": "f014.webp",
+      "bbox": [
+        0.3458,
+        0.0204,
+        0.6458,
+        1.0
+      ],
+      "cx": 0.491,
+      "cy": 0.1424
+    },
+    {
+      "index": 15,
+      "sourceFrame": 45,
+      "filename": "f015.webp",
+      "bbox": [
+        0.3448,
+        0.0204,
+        0.6469,
+        1.0
+      ],
+      "cx": 0.4911,
+      "cy": 0.1419
+    },
+    {
+      "index": 16,
+      "sourceFrame": 48,
+      "filename": "f016.webp",
+      "bbox": [
+        0.3458,
+        0.0185,
+        0.6469,
+        1.0
+      ],
+      "cx": 0.491,
+      "cy": 0.1409
+    },
+    {
+      "index": 17,
+      "sourceFrame": 51,
+      "filename": "f017.webp",
+      "bbox": [
+        0.3448,
+        0.0185,
+        0.6469,
+        1.0
+      ],
+      "cx": 0.4911,
+      "cy": 0.1406
+    },
+    {
+      "index": 18,
+      "sourceFrame": 54,
+      "filename": "f018.webp",
+      "bbox": [
+        0.3438,
+        0.0185,
+        0.6469,
+        1.0
+      ],
+      "cx": 0.491,
+      "cy": 0.1403
+    },
+    {
+      "index": 19,
+      "sourceFrame": 57,
+      "filename": "f019.webp",
+      "bbox": [
+        0.3417,
+        0.0167,
+        0.65,
+        1.0
+      ],
+      "cx": 0.4908,
+      "cy": 0.1392
+    },
+    {
+      "index": 20,
+      "sourceFrame": 60,
+      "filename": "f020.webp",
+      "bbox": [
+        0.3365,
+        0.0167,
+        0.6552,
+        1.0
+      ],
+      "cx": 0.4902,
+      "cy": 0.1387
+    },
+    {
+      "index": 21,
+      "sourceFrame": 63,
+      "filename": "f021.webp",
+      "bbox": [
+        0.3302,
+        0.0148,
+        0.6625,
+        1.0
+      ],
+      "cx": 0.4895,
+      "cy": 0.1381
+    },
+    {
+      "index": 22,
+      "sourceFrame": 66,
+      "filename": "f022.webp",
+      "bbox": [
+        0.324,
+        0.0148,
+        0.6719,
+        1.0
+      ],
+      "cx": 0.4892,
+      "cy": 0.1379
+    },
+    {
+      "index": 23,
+      "sourceFrame": 69,
+      "filename": "f023.webp",
+      "bbox": [
+        0.3115,
+        0.0148,
+        0.6792,
+        1.0
+      ],
+      "cx": 0.4894,
+      "cy": 0.1381
+    },
+    {
+      "index": 24,
+      "sourceFrame": 72,
+      "filename": "f024.webp",
+      "bbox": [
+        0.3146,
+        0.0167,
+        0.676,
+        1.0
+      ],
+      "cx": 0.49,
+      "cy": 0.1387
+    },
+    {
+      "index": 25,
+      "sourceFrame": 75,
+      "filename": "f025.webp",
+      "bbox": [
+        0.3219,
+        0.0167,
+        0.6687,
+        1.0
+      ],
+      "cx": 0.4912,
+      "cy": 0.1391
+    },
+    {
+      "index": 26,
+      "sourceFrame": 78,
+      "filename": "f026.webp",
+      "bbox": [
+        0.3302,
+        0.0185,
+        0.6562,
+        1.0
+      ],
+      "cx": 0.4924,
+      "cy": 0.1398
+    },
+    {
+      "index": 27,
+      "sourceFrame": 81,
+      "filename": "f027.webp",
+      "bbox": [
+        0.3365,
+        0.0185,
+        0.6469,
+        1.0
+      ],
+      "cx": 0.4934,
+      "cy": 0.1398
+    },
+    {
+      "index": 28,
+      "sourceFrame": 84,
+      "filename": "f028.webp",
+      "bbox": [
+        0.3417,
+        0.0167,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4931,
+      "cy": 0.1388
+    },
+    {
+      "index": 29,
+      "sourceFrame": 87,
+      "filename": "f029.webp",
+      "bbox": [
+        0.3396,
+        0.0185,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4914,
+      "cy": 0.14
+    },
+    {
+      "index": 30,
+      "sourceFrame": 90,
+      "filename": "f030.webp",
+      "bbox": [
+        0.3385,
+        0.0167,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4904,
+      "cy": 0.1392
+    },
+    {
+      "index": 31,
+      "sourceFrame": 93,
+      "filename": "f031.webp",
+      "bbox": [
+        0.3406,
+        0.0185,
+        0.6375,
+        1.0
+      ],
+      "cx": 0.4904,
+      "cy": 0.1401
+    },
+    {
+      "index": 32,
+      "sourceFrame": 96,
+      "filename": "f032.webp",
+      "bbox": [
+        0.3417,
+        0.0185,
+        0.6365,
+        1.0
+      ],
+      "cx": 0.4912,
+      "cy": 0.1401
+    },
+    {
+      "index": 33,
+      "sourceFrame": 99,
+      "filename": "f033.webp",
+      "bbox": [
+        0.3385,
+        0.0204,
+        0.6365,
+        1.0
+      ],
+      "cx": 0.4918,
+      "cy": 0.1412
+    },
+    {
+      "index": 34,
+      "sourceFrame": 102,
+      "filename": "f034.webp",
+      "bbox": [
+        0.3375,
+        0.0185,
+        0.6375,
+        1.0
+      ],
+      "cx": 0.4925,
+      "cy": 0.1404
+    },
+    {
+      "index": 35,
+      "sourceFrame": 105,
+      "filename": "f035.webp",
+      "bbox": [
+        0.3385,
+        0.0204,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4938,
+      "cy": 0.1428
+    },
+    {
+      "index": 36,
+      "sourceFrame": 108,
+      "filename": "f036.webp",
+      "bbox": [
+        0.3385,
+        0.0204,
+        0.6458,
+        1.0
+      ],
+      "cx": 0.4948,
+      "cy": 0.1441
+    },
+    {
+      "index": 37,
+      "sourceFrame": 111,
+      "filename": "f037.webp",
+      "bbox": [
+        0.3365,
+        0.0222,
+        0.6531,
+        1.0
+      ],
+      "cx": 0.4959,
+      "cy": 0.1455
+    },
+    {
+      "index": 38,
+      "sourceFrame": 114,
+      "filename": "f038.webp",
+      "bbox": [
+        0.3354,
+        0.0222,
+        0.6573,
+        1.0
+      ],
+      "cx": 0.4967,
+      "cy": 0.1459
+    },
+    {
+      "index": 39,
+      "sourceFrame": 117,
+      "filename": "f039.webp",
+      "bbox": [
+        0.3365,
+        0.0222,
+        0.6573,
+        1.0
+      ],
+      "cx": 0.4972,
+      "cy": 0.1458
+    },
+    {
+      "index": 40,
+      "sourceFrame": 121,
+      "filename": "f040.webp",
+      "bbox": [
+        0.3354,
+        0.0204,
+        0.6573,
+        1.0
+      ],
+      "cx": 0.4975,
+      "cy": 0.1446
+    },
+    {
+      "index": 41,
+      "sourceFrame": 124,
+      "filename": "f041.webp",
+      "bbox": [
+        0.3333,
+        0.0204,
+        0.6583,
+        1.0
+      ],
+      "cx": 0.4978,
+      "cy": 0.1438
+    },
+    {
+      "index": 42,
+      "sourceFrame": 127,
+      "filename": "f042.webp",
+      "bbox": [
+        0.3302,
+        0.0167,
+        0.6583,
+        1.0
+      ],
+      "cx": 0.4981,
+      "cy": 0.1407
+    },
+    {
+      "index": 43,
+      "sourceFrame": 130,
+      "filename": "f043.webp",
+      "bbox": [
+        0.3292,
+        0.0167,
+        0.6542,
+        1.0
+      ],
+      "cx": 0.4974,
+      "cy": 0.1396
+    },
+    {
+      "index": 44,
+      "sourceFrame": 133,
+      "filename": "f044.webp",
+      "bbox": [
+        0.3302,
+        0.0167,
+        0.6458,
+        1.0
+      ],
+      "cx": 0.4963,
+      "cy": 0.1393
+    },
+    {
+      "index": 45,
+      "sourceFrame": 136,
+      "filename": "f045.webp",
+      "bbox": [
+        0.3365,
+        0.0185,
+        0.6365,
+        1.0
+      ],
+      "cx": 0.4952,
+      "cy": 0.14
+    },
+    {
+      "index": 46,
+      "sourceFrame": 139,
+      "filename": "f046.webp",
+      "bbox": [
+        0.3438,
+        0.0167,
+        0.6312,
+        1.0
+      ],
+      "cx": 0.4943,
+      "cy": 0.1391
+    },
+    {
+      "index": 47,
+      "sourceFrame": 142,
+      "filename": "f047.webp",
+      "bbox": [
+        0.35,
+        0.0148,
+        0.6281,
+        1.0
+      ],
+      "cx": 0.4929,
+      "cy": 0.1387
+    },
+    {
+      "index": 48,
+      "sourceFrame": 145,
+      "filename": "f048.webp",
+      "bbox": [
+        0.351,
+        0.0167,
+        0.6292,
+        1.0
+      ],
+      "cx": 0.4914,
+      "cy": 0.139
+    },
+    {
+      "index": 49,
+      "sourceFrame": 148,
+      "filename": "f049.webp",
+      "bbox": [
+        0.3521,
+        0.0148,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4905,
+      "cy": 0.1382
+    },
+    {
+      "index": 50,
+      "sourceFrame": 151,
+      "filename": "f050.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4893,
+      "cy": 0.1381
+    },
+    {
+      "index": 51,
+      "sourceFrame": 154,
+      "filename": "f051.webp",
+      "bbox": [
+        0.3583,
+        0.013,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4893,
+      "cy": 0.1371
+    },
+    {
+      "index": 52,
+      "sourceFrame": 157,
+      "filename": "f052.webp",
+      "bbox": [
+        0.3615,
+        0.013,
+        0.6292,
+        1.0
+      ],
+      "cx": 0.4902,
+      "cy": 0.137
+    },
+    {
+      "index": 53,
+      "sourceFrame": 160,
+      "filename": "f053.webp",
+      "bbox": [
+        0.3615,
+        0.013,
+        0.6292,
+        1.0
+      ],
+      "cx": 0.4912,
+      "cy": 0.137
+    },
+    {
+      "index": 54,
+      "sourceFrame": 163,
+      "filename": "f054.webp",
+      "bbox": [
+        0.3615,
+        0.0111,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4913,
+      "cy": 0.1357
+    },
+    {
+      "index": 55,
+      "sourceFrame": 166,
+      "filename": "f055.webp",
+      "bbox": [
+        0.3594,
+        0.0111,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4922,
+      "cy": 0.1352
+    },
+    {
+      "index": 56,
+      "sourceFrame": 169,
+      "filename": "f056.webp",
+      "bbox": [
+        0.3583,
+        0.0111,
+        0.6323,
+        1.0
+      ],
+      "cx": 0.4936,
+      "cy": 0.135
+    },
+    {
+      "index": 57,
+      "sourceFrame": 172,
+      "filename": "f057.webp",
+      "bbox": [
+        0.3583,
+        0.0111,
+        0.6344,
+        1.0
+      ],
+      "cx": 0.4943,
+      "cy": 0.1349
+    },
+    {
+      "index": 58,
+      "sourceFrame": 175,
+      "filename": "f058.webp",
+      "bbox": [
+        0.3583,
+        0.0111,
+        0.6354,
+        1.0
+      ],
+      "cx": 0.4942,
+      "cy": 0.1354
+    },
+    {
+      "index": 59,
+      "sourceFrame": 178,
+      "filename": "f059.webp",
+      "bbox": [
+        0.3583,
+        0.013,
+        0.6354,
+        1.0
+      ],
+      "cx": 0.4935,
+      "cy": 0.1362
+    },
+    {
+      "index": 60,
+      "sourceFrame": 181,
+      "filename": "f060.webp",
+      "bbox": [
+        0.3583,
+        0.0148,
+        0.6354,
+        1.0
+      ],
+      "cx": 0.4931,
+      "cy": 0.1374
+    },
+    {
+      "index": 61,
+      "sourceFrame": 184,
+      "filename": "f061.webp",
+      "bbox": [
+        0.3573,
+        0.0148,
+        0.6354,
+        1.0
+      ],
+      "cx": 0.4926,
+      "cy": 0.1376
+    },
+    {
+      "index": 62,
+      "sourceFrame": 187,
+      "filename": "f062.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6354,
+        1.0
+      ],
+      "cx": 0.4922,
+      "cy": 0.1365
+    },
+    {
+      "index": 63,
+      "sourceFrame": 190,
+      "filename": "f063.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6365,
+        1.0
+      ],
+      "cx": 0.4923,
+      "cy": 0.1364
+    },
+    {
+      "index": 64,
+      "sourceFrame": 193,
+      "filename": "f064.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6365,
+        1.0
+      ],
+      "cx": 0.4928,
+      "cy": 0.1364
+    },
+    {
+      "index": 65,
+      "sourceFrame": 196,
+      "filename": "f065.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6375,
+        1.0
+      ],
+      "cx": 0.4935,
+      "cy": 0.1365
+    },
+    {
+      "index": 66,
+      "sourceFrame": 199,
+      "filename": "f066.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6375,
+        1.0
+      ],
+      "cx": 0.4943,
+      "cy": 0.1365
+    },
+    {
+      "index": 67,
+      "sourceFrame": 202,
+      "filename": "f067.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6385,
+        1.0
+      ],
+      "cx": 0.495,
+      "cy": 0.1366
+    },
+    {
+      "index": 68,
+      "sourceFrame": 205,
+      "filename": "f068.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6385,
+        1.0
+      ],
+      "cx": 0.4952,
+      "cy": 0.1366
+    },
+    {
+      "index": 69,
+      "sourceFrame": 208,
+      "filename": "f069.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6396,
+        1.0
+      ],
+      "cx": 0.4952,
+      "cy": 0.1367
+    },
+    {
+      "index": 70,
+      "sourceFrame": 211,
+      "filename": "f070.webp",
+      "bbox": [
+        0.3573,
+        0.013,
+        0.6396,
+        1.0
+      ],
+      "cx": 0.4952,
+      "cy": 0.137
+    },
+    {
+      "index": 71,
+      "sourceFrame": 214,
+      "filename": "f071.webp",
+      "bbox": [
+        0.3563,
+        0.0148,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4953,
+      "cy": 0.1379
+    },
+    {
+      "index": 72,
+      "sourceFrame": 217,
+      "filename": "f072.webp",
+      "bbox": [
+        0.3563,
+        0.0148,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4952,
+      "cy": 0.1381
+    },
+    {
+      "index": 73,
+      "sourceFrame": 220,
+      "filename": "f073.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4951,
+      "cy": 0.1382
+    },
+    {
+      "index": 74,
+      "sourceFrame": 223,
+      "filename": "f074.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4949,
+      "cy": 0.1383
+    },
+    {
+      "index": 75,
+      "sourceFrame": 226,
+      "filename": "f075.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6406,
+        1.0
+      ],
+      "cx": 0.4946,
+      "cy": 0.1386
+    },
+    {
+      "index": 76,
+      "sourceFrame": 229,
+      "filename": "f076.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4945,
+      "cy": 0.1388
+    },
+    {
+      "index": 77,
+      "sourceFrame": 232,
+      "filename": "f077.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4945,
+      "cy": 0.1388
+    },
+    {
+      "index": 78,
+      "sourceFrame": 235,
+      "filename": "f078.webp",
+      "bbox": [
+        0.3552,
+        0.0148,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4946,
+      "cy": 0.139
+    },
+    {
+      "index": 79,
+      "sourceFrame": 239,
+      "filename": "f079.webp",
+      "bbox": [
+        0.3542,
+        0.0148,
+        0.6417,
+        1.0
+      ],
+      "cx": 0.4949,
+      "cy": 0.1391
+    }
+  ]
+}
